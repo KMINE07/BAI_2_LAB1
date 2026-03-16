@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BAI_2_LAB1/BAI_2_LAB1.vcxproj" />
+</Solution>
